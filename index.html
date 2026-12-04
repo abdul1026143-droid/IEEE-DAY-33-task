@@ -1,0 +1,36 @@
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Resource Directory</title>
+  </head>
+
+  <body>
+    <header>
+      <h1>Student Resource Directory</h1>
+      <p>Find helpful learning resources for your studies.</p>
+    </header>
+
+    <main>
+      <input
+        type="text"
+        id="searchInput"
+        placeholder="Search resources..."
+      />
+
+      <select id="categoryFilter">
+        <option value="All">All Categories</option>
+        <option value="Programming">Programming</option>
+        <option value="Web Development">Web Development</option>
+        <option value="Networking">Networking</option>
+        <option value="Database">Database</option>
+      </select>
+
+      <div id="app"></div>
+    </main>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
